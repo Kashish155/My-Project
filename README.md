@@ -1,22 +1,17 @@
 
-# My Project
--My project based on agile model
+## Project title
+- My Project
 
+##  Project Description
+- My project based on agile model
 
-## Authors
+## Team Members
+- Kashish Ashok Shahu
+- Aishwarya Sanjay Khopde
+- Omkar Yogesh Nigade
+- Shrutika Rajendra Kate
+- Shivam Devidas Kadam
 
-- [Kashish Shahu](https://github.com/Kashish155/My-Project)
-- [Aishwarya Khopade](https://github.com/Aishwarya-os/my-project)
-
-
-## 🛠 Skills
+## Tools & technologies
 - Github
-- Jira Skills
-
-
-## 🚀 About Me
-- My name is Kashish Shahu
-- I study in Sarhad college 
-- I pursue Bsc.Cs
-
-
+- Jira Software
